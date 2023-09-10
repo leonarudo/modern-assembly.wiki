@@ -38,7 +38,7 @@ end
 # Variables
 Modern Assembly supports local mutable variables.<br>
 ```
-fn exampel:
+fn example:
   let x 6
 end
 ```
@@ -63,6 +63,14 @@ end
 * ``<return> -> return type
 * ``end`` -> function end
 
+### Example
+```
+fn example a-i64 b-i64: i64
+  let sum-i64 
+  add sum a b
+  return sum
+end
+```
 ## Call
 You can call function using ``<fn_name>(<args>)``
 ```
