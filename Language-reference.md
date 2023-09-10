@@ -74,5 +74,6 @@ end
 ## Call
 You can call function using ``<fn_name>(<args>)``
 ```
+print("Hello world!")
 example(4 6)
 ```
