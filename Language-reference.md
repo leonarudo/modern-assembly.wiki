@@ -74,5 +74,5 @@ end
 ## Call
 You can call function using ``<fn_name>(<args>)``
 ```
-print("Hello World!")
+example(4 6)
 ```
