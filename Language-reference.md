@@ -43,10 +43,10 @@ fn example:
 end
 ```
 
-You can define there type with ``<var_name>-<type>)``<br>
+You can define there type with ``let <type> <var_name> <value>)``<br>
 ```
 fn exampel:
-  let x-i64 6
+  let i64 x 6
 end
 ```
 
@@ -60,13 +60,13 @@ end
 ``` 
 * ``<name>`` -> function name
 * ``<args>`` -> function arguments (mutable)
-* ``<return> -> return type
+* ``<return>`` -> return type
 * ``end`` -> function end
 
 ### Example
 ```
-fn example a-i64 b-i64: i64
-  let sum-i64 
+fn example a b: i64
+  let i64 sum
   add sum a b
   return sum
 end
